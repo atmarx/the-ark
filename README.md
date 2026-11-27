@@ -188,5 +188,7 @@ The code is [MIT](LICENSE).  The writing, design, and drive README are
 [CC BY-SA 4.0](LICENSE-CONTENT).
 
 The content the tool downloads is not covered by either.  Each source keeps
-its own license: mostly CC BY-SA, public domain, and other open licenses.
-The models are Apache 2.0.
+its own license: mostly CC BY-SA, public domain, and other open licenses,
+with a few NonCommercial pieces (so don't sell a drive).  The models are
+Apache 2.0, and gpt-oss comes with OpenAI's usage policy.  The full
+source-by-source audit is in [docs/LICENSES.md](docs/LICENSES.md).

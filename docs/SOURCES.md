@@ -1,7 +1,9 @@
 # Sources
 
-What's on each loadout.  Everything here is public domain, Creative
-Commons, or openly licensed, and each source keeps its own license.
+What's on each loadout.  Each source keeps its own license: most is public
+domain, Creative Commons, or open-source, but a few pieces (iFixit, TED, some
+LibreTexts pages) are NonCommercial, and a few are still being cleared.  The
+audit, source by source, is in [LICENSES.md](LICENSES.md).
 
 Sizes are from the Kiwix catalog as of October 2026, in decimal GB.  They
 drift by a few percent with every new build.
